@@ -1,0 +1,94 @@
+# ==========================================
+# EduCore ERP - Git Ignore Configuration
+# ==========================================
+
+# --- Python / Backend ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.db
+*.sqlite
+*.sqlite3
+*.log
+*.log.*
+.python-version
+.python_env
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+build/
+dist/
+pip-wheel-metadata/
+*.egg-info/
+.eggs/
+venv/
+.venv/
+backend/.venv/
+
+# --- Node / Frontend ---
+node_modules/
+.next/
+frontend/.next/
+.vite/
+dist/
+build/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Lockfiles (Generally recommended to commit for applications to lock dependency versions.
+# Uncomment below if you explicitly want to ignore them)
+# package-lock.json
+# pnpm-lock.yaml
+# yarn.lock
+
+# --- Environment Variables & Secrets ---
+.env
+.env.*
+!.env.example
+
+# --- IDEs and Editors ---
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*~
+*.sublime-project
+*.sublime-workspace
+
+# --- OS-specific files ---
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# --- Misc Temp / Cache / Process IDs ---
+*.tmp
+*.temp
+*.pid
+.backend.pid
+.frontend.pid
+backend.log
+frontend.log
+
+# --- Local Databases & Test Artifacts ---
+test_seed.db
+/backend/test_seed.db
+
+# --- Docker ---
+docker-compose.override.yml
+
+# --- Generated Documentation ---
+docs/_build/
+
+# --- Unwanted Workspace Files / Archives ---
+/unwanted_files/
